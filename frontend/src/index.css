@@ -50,8 +50,10 @@
   }
 }
 
-body {
-  margin: 0;
+body{
+margin:0;
+background:#050a14;
+font-family:Poppins;
 }
 
 #root {
