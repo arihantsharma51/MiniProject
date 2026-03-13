@@ -1,0 +1,14 @@
+/Users/ritikrajsingh/Desktop/MiniProject/backend/bin/Debug/net10.0/backend
+/Users/ritikrajsingh/Desktop/MiniProject/backend/bin/Debug/net10.0/backend.deps.json
+/Users/ritikrajsingh/Desktop/MiniProject/backend/bin/Debug/net10.0/backend.runtimeconfig.json
+/Users/ritikrajsingh/Desktop/MiniProject/backend/bin/Debug/net10.0/backend.dll
+/Users/ritikrajsingh/Desktop/MiniProject/backend/bin/Debug/net10.0/backend.pdb
+/Users/ritikrajsingh/Desktop/MiniProject/backend/obj/Debug/net10.0/backend.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ritikrajsingh/Desktop/MiniProject/backend/obj/Debug/net10.0/backend.AssemblyInfoInputs.cache
+/Users/ritikrajsingh/Desktop/MiniProject/backend/obj/Debug/net10.0/backend.AssemblyInfo.cs
+/Users/ritikrajsingh/Desktop/MiniProject/backend/obj/Debug/net10.0/backend.csproj.CoreCompileInputs.cache
+/Users/ritikrajsingh/Desktop/MiniProject/backend/obj/Debug/net10.0/backend.dll
+/Users/ritikrajsingh/Desktop/MiniProject/backend/obj/Debug/net10.0/refint/backend.dll
+/Users/ritikrajsingh/Desktop/MiniProject/backend/obj/Debug/net10.0/backend.pdb
+/Users/ritikrajsingh/Desktop/MiniProject/backend/obj/Debug/net10.0/backend.genruntimeconfig.cache
+/Users/ritikrajsingh/Desktop/MiniProject/backend/obj/Debug/net10.0/ref/backend.dll
